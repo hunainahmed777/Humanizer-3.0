@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" width="144" height="144" alt="Humanizer 3.0 logo">
+</p>
+
 # Humanizer 3.0
 
 A writing skill for people who want a clearer draft that still sounds like them. Humanizer helps preserve the details that matter, from the limits of a research finding to the way you switch languages in a message.
