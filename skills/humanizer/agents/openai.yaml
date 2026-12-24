@@ -1,0 +1,14 @@
+interface:
+  display_name: Humanizer
+  short_description: Natural, precise writing that preserves facts and voice
+  default_prompt: Use $humanizer to revise this text for a natural voice, clarity,
+    and factual accuracy.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
