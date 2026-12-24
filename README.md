@@ -12,6 +12,20 @@ A writing skill for people who want a clearer draft that still sounds like them.
 
 The shorter version keeps the sample size, the pilot setting and what counted as success.
 
+## Try it in any chat
+
+Copy this into a chat and add a paragraph of your own.
+
+> Tighten this paragraph. Keep my wording where it already works. Preserve every number, name and qualification. If a claim sounds stronger after the edit, put the original wording back.
+
+That’s a quick way to try the editing style. The full skill also includes [genre examples](skills/humanizer/references/genre-playbook.md) and a local checker.
+
+## Install with the skills CLI
+
+```bash
+npx skills add hunainahmed777/Humanizer-3.0 --skill humanizer
+```
+
 ## Install in Codex
 
 Paste this request into Codex with the skill installer available.
@@ -55,3 +69,7 @@ The checker reports changes to common patterns such as numbers, citations, links
 Read the [editing instructions](skills/humanizer/SKILL.md), browse the [genre examples](skills/humanizer/references/genre-playbook.md) or explore the [editorial sources](skills/humanizer/references/editorial-foundations.md).
 
 You can download, install and use Humanizer for your own writing. Follow any disclosure rules that apply to your work.
+
+## When “make it better” could mean a few things
+
+[Readback](https://github.com/hunainahmed777/Readback#try-it-in-any-chat) is my other skill. Ask it to check what you mean before editing. A shorter report and a report that’s easier to skim can be two very different drafts.
